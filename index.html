@@ -123,7 +123,33 @@ nav a:hover::after {
 }
 
 /* SOCIAL LINKS */
+/* OFFICIAL STORE */
 
+.store-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 12px auto 22px;
+  gap: 5px;
+}
+
+.store-link img {
+  width: 105px;
+  height: 105px;
+  object-fit: contain;
+  transition: transform .3s ease;
+}
+
+.store-link a:hover img {
+  transform: scale(1.08);
+}
+
+.store-link span {
+  color: #c3c7cd;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
 .socials {
   display: flex;
   justify-content: center;
@@ -458,14 +484,12 @@ footer .footer-brand {
 
   
   <img class="brand-logo" src="assets/nordborn-logo.png" alt="NORDBORN - Beyond the Sound">
-
-  <nav>
-    <a href="#home">HOME</a>
-    <a href="#music">MUSIC</a>
-    <a href="#videos">VIDEOS</a>
-    <a href="#about">ABOUT</a>
-    <a href="#contact">CONTACT</a>
-  </nav>
+<div class="store-link">
+  <a href="store.html" aria-label="NORDBORN Official Store">
+    <img src="assets/Store.png" alt="NORDBORN Store">
+  </a>
+  <span>OFFICIAL STORE</span>
+</div>
 
   <div class="socials">
     <a href="https://www.facebook.com/NordrainMusic" class="social-icon facebook">
